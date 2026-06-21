@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Website</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body >
+
+    <nav class="navbar">
+        <div class="logo">
+            🌙 Moonlight Café
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="#about">About</a>
+            <a href="#reservation">Reservation</a>
+            <!-- <a href="#contact">Contact</a> -->
+        </div>
+    </nav>
+    <section id="home" class="hero" >
+        <div class="hero-content" >
+            <h1
+        >🌙 Moonlight Café</h1>
+            <p >Brewing Memories, One Cup at a Time.</p>
+        </div>
+    </section>
+
+    <section class="menu-preview">
+    <div class="menu-preview__content">
+        <h2>☕ Crafted With Love</h2>
+        <p>
+            From freshly brewed coffees and creamy lattes to delicious desserts,
+            every item is prepared to make your visit memorable.
+        </p>
+
+        <a href="menu.html" class="menu-preview__btn">
+            Explore Our Menu
+        </a>
+    </div>
+</section>
+
+    <section id="about"  >
+        <p id="about-p1" >About Us</p>
+        <p id="about-p2"
+            >
+            Welcome to Moonlight Café, where every cup tells a story and every visit creates a
+            memory. Founded in 2022,
+            Moonlight Café was built with a vision of creating a warm and cozy space where people can relax, connect,
+            and enjoy handcrafted coffee.</p>
+        <p id="about-p3"
+            >
+            <b>Meet Our Team</b>
+        </p>
+
+        <div id="card-container" >
+            <div class="about-card">
+                <img 
+                    src="assets/young-man-sad-expression_1194-2829.avif" alt="person1" />
+                <h3>Aarav Sharma <br> Founder & CEO</h3>
+                A passionate coffee enthusiast, Aarav founded Moonlight Café with the dream of bringing premium coffee
+                experiences to the community. His focus on quality, innovation, and customer satisfaction has made
+                Moonlight Café a favorite destination for coffee lovers.
+            </div>
+            <div class="about-card">
+                <img 
+                    src="assets/bea3491915571d34a026753f4a872000.jpg" alt="person2" />
+                <h3>Priya Mehta <br> Operations Manager</h3>
+                Priya ensures that every guest enjoys exceptional service and a welcoming atmosphere. She oversees daily
+                operations and works closely with the team to maintain the highest standards.
+            </div>
+            <div class="about-card">
+                <img  src='assets/images.jfif' alt="person3" />
+                <h3>Rohan Verma <br> Head Barista</h3>
+                With years of experience in coffee brewing and latte art, Rohan crafts each beverage with precision and
+                passion, ensuring every cup delivers a unique experience.
+            </div>
+            <div class="about-card">
+                <img  src='assets/images.jfif' alt="person3" />
+                <h3>Rohan Verma <br> Head Barista</h3>
+                With years of experience in coffee brewing and latte art, Rohan crafts each beverage with precision and
+                passion, ensuring every cup delivers a unique experience.
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" >
+        <div id="reservation-container" >
+            <p id="reserv-p" >Reservation Form
+            </p>
+            <form action="thankyou.html">
+                <div class="input-group">
+                    <label for="name">Guest Name</label>
+                    <input type="text" name="name" id="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="slot">Date & Time</label>
+                    <input type="datetime-local" id="slot" name="slot" required>
+                </div>
+
+                <button type="submit" class="reserve-btn">
+                    ☕ Reserve Table
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="foot-panel1">
+            <a href="#" >Back to top</a>
+        </div>
+        <div class="foot-panel2">
+            <ul>
+                <li>
+                    <p>Get to Know Us</p>
+                </li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Press Releases</a></li>
+
+            </ul>
+            <ul>
+                <li>
+                    <p>Customer Service</p>
+                </li>
+                <li><a href="#">Help</a></li>
+                <li><a href="#">Feedback</a></li>
+
+            </ul>
+
+
+        </div>
+
+        <div class="foot-panel3">
+            <div class="pages">
+                <a href="#">Conditions of Use</a><br>
+                <a href="#">Privacy Notice</a><br>
+                <a href="#">Your Ads Privacy Choices</a><br>
+            </div>
+            <div class="copyright">
+                © 1996-2026, Moonlight.com, Inc. or its affiliates
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
